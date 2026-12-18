@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11141b">
+  <title>Hero Roulette · Dota 2</title>
+  <link rel="stylesheet" href="./static/style.css">
+  <script type="module" src="./static/wheel.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-mark" aria-hidden="true"><span></span></div>
+      <div>
+        <h1>Hero Roulette</h1>
+        <p>Dota 2 random hero picker</p>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="game" class="game">
+      <div class="wheel-column">
+        <div class="wheel-stage">
+          <div class="pointer" aria-hidden="true"></div>
+          <canvas id="wheel" width="1000" height="1000" aria-label="Spinning Dota 2 hero wheel">
+            Your browser does not support the wheel animation.
+          </canvas>
+          <div class="hub-form">
+            <button id="spin-button" type="button" class="spin-button" aria-label="Spin the hero wheel" disabled>
+              <span class="spin-arrow" aria-hidden="true">↻</span>
+              <span id="spin-label">SPIN</span>
+            </button>
+          </div>
+        </div>
+        <p class="wheel-caption"><span class="live-dot"></span> <span id="pool-count">Loading heroes…</span> <span class="caption-divider">·</span> Equal odds per slice</p>
+        <p id="art-status" class="art-status"></p>
+      </div>
+      <aside class="panel">
+        <section class="result-section" aria-labelledby="result-heading">
+          <h2 id="result-heading">Your hero</h2>
+          <div id="result" aria-live="polite" aria-atomic="true">
+            <div class="empty-result">
+              <div class="empty-symbol" aria-hidden="true">?</div>
+              <p>Spin the wheel to pick your hero.</p>
+            </div>
+          </div>
+        </section>
+        <section class="settings">
+          <h2>Hero pool</h2>
+          <label for="pool-size" class="sr-only">Choose a hero pool</label>
+          <select id="pool-size" name="size" disabled>
+            <option value="all">All heroes</option>
+          </select>
+          <button type="button" id="shuffle-button" class="shuffle-button" hidden disabled>
+            <span aria-hidden="true">⤨</span> Shuffle pool
+          </button>
+          <div id="pool-note" class="pool-note">Smaller pools make individual hero icons easier to see.</div>
+        </section>
+        <div class="attributes" aria-label="Slice colors">
+          <span><i class="strength"></i> Strength</span>
+          <span><i class="agility"></i> Agility</span>
+          <span><i class="intelligence"></i> Intelligence</span>
+          <span><i class="universal"></i> Universal</span>
+        </div>
+        <p id="error" role="alert" hidden></p>
+        <noscript><p>JavaScript is required to spin the wheel.</p></noscript>
+      </aside>
+    </section>
+  </main>
+  <footer>Unofficial fan tool. Hero artwork provided by Valve.</footer>
+  <template id="empty-result-template">
+    <div class="empty-result">
+      <div class="empty-symbol" aria-hidden="true">?</div>
+      <p>Spin the wheel to pick your hero.</p>
+    </div>
+  </template>
+  <template id="hero-result-template">
+    <div class="hero-result">
+      <div class="portrait-frame"><img class="hero-portrait" alt="" referrerpolicy="no-referrer"></div>
+      <div class="result-details">
+        <img class="result-icon" alt="" referrerpolicy="no-referrer">
+        <div><div class="hero-name"></div><div class="hero-attribute"></div></div>
+      </div>
+    </div>
+  </template>
+</body>
+</html>

@@ -1,0 +1,54 @@
+{
+  "low-intelligence": {
+    "title": "highly regarded",
+    "description": "The ten lowest-intelligence heroes, with ties broken by lower intelligence gain.",
+    "heroes": [
+      "ogre_magi",
+      "antimage",
+      "troll_warlord",
+      "lone_druid",
+      "riki",
+      "juggernaut",
+      "spirit_breaker",
+      "faceless_void",
+      "slardar",
+      "centaur"
+    ]
+  },
+  "nicks-puddle": {
+    "title": "nicks puddle",
+    "description": "Nick's five-hero pool.",
+    "heroes": [
+      "pudge",
+      "shredder",
+      "techies",
+      "necrolyte",
+      "shadow_shaman"
+    ]
+  },
+    "personal-space": {
+    "title": "RESTRAINING ORDER ENJOYERS",
+    "description": "Heroes who refuse to respect personal space.",
+    "heroes": [
+      "pudge",
+      "batrider",
+      "bane",
+      "shadow_shaman",
+      "magnataur",
+      "spirit_breaker",
+      "bloodseeker"
+    ]
+  },
+  "uninvited-houseguests": {
+    "title": "HOME INVASION ENTHUSIASTS",
+    "description": "Your location has never been your own business.",
+    "heroes": [
+      "spirit_breaker",
+      "furion",
+      "spectre",
+      "dawnbreaker",
+      "abyssal_underlord",
+      "tinker"
+    ]
+  }
+}

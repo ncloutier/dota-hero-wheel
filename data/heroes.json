@@ -1,0 +1,770 @@
+[
+  {
+    "id": 102,
+    "slug": "abaddon",
+    "name": "Abaddon",
+    "attribute": 3
+  },
+  {
+    "id": 73,
+    "slug": "alchemist",
+    "name": "Alchemist",
+    "attribute": 0
+  },
+  {
+    "id": 68,
+    "slug": "ancient_apparition",
+    "name": "Ancient Apparition",
+    "attribute": 2
+  },
+  {
+    "id": 1,
+    "slug": "antimage",
+    "name": "Anti-Mage",
+    "attribute": 1
+  },
+  {
+    "id": 113,
+    "slug": "arc_warden",
+    "name": "Arc Warden",
+    "attribute": 3
+  },
+  {
+    "id": 2,
+    "slug": "axe",
+    "name": "Axe",
+    "attribute": 0
+  },
+  {
+    "id": 3,
+    "slug": "bane",
+    "name": "Bane",
+    "attribute": 3
+  },
+  {
+    "id": 65,
+    "slug": "batrider",
+    "name": "Batrider",
+    "attribute": 3
+  },
+  {
+    "id": 38,
+    "slug": "beastmaster",
+    "name": "Beastmaster",
+    "attribute": 3
+  },
+  {
+    "id": 150,
+    "slug": "bex",
+    "name": "Bex & Bogg",
+    "attribute": 2
+  },
+  {
+    "id": 4,
+    "slug": "bloodseeker",
+    "name": "Bloodseeker",
+    "attribute": 1
+  },
+  {
+    "id": 62,
+    "slug": "bounty_hunter",
+    "name": "Bounty Hunter",
+    "attribute": 1
+  },
+  {
+    "id": 78,
+    "slug": "brewmaster",
+    "name": "Brewmaster",
+    "attribute": 3
+  },
+  {
+    "id": 99,
+    "slug": "bristleback",
+    "name": "Bristleback",
+    "attribute": 0
+  },
+  {
+    "id": 61,
+    "slug": "broodmother",
+    "name": "Broodmother",
+    "attribute": 1
+  },
+  {
+    "id": 96,
+    "slug": "centaur",
+    "name": "Centaur Warrunner",
+    "attribute": 0
+  },
+  {
+    "id": 81,
+    "slug": "chaos_knight",
+    "name": "Chaos Knight",
+    "attribute": 0
+  },
+  {
+    "id": 66,
+    "slug": "chen",
+    "name": "Chen",
+    "attribute": 2
+  },
+  {
+    "id": 56,
+    "slug": "clinkz",
+    "name": "Clinkz",
+    "attribute": 1
+  },
+  {
+    "id": 51,
+    "slug": "rattletrap",
+    "name": "Clockwerk",
+    "attribute": 0
+  },
+  {
+    "id": 5,
+    "slug": "crystal_maiden",
+    "name": "Crystal Maiden",
+    "attribute": 2
+  },
+  {
+    "id": 55,
+    "slug": "dark_seer",
+    "name": "Dark Seer",
+    "attribute": 2
+  },
+  {
+    "id": 119,
+    "slug": "dark_willow",
+    "name": "Dark Willow",
+    "attribute": 2
+  },
+  {
+    "id": 135,
+    "slug": "dawnbreaker",
+    "name": "Dawnbreaker",
+    "attribute": 0
+  },
+  {
+    "id": 50,
+    "slug": "dazzle",
+    "name": "Dazzle",
+    "attribute": 3
+  },
+  {
+    "id": 43,
+    "slug": "death_prophet",
+    "name": "Death Prophet",
+    "attribute": 3
+  },
+  {
+    "id": 87,
+    "slug": "disruptor",
+    "name": "Disruptor",
+    "attribute": 2
+  },
+  {
+    "id": 69,
+    "slug": "doom_bringer",
+    "name": "Doom",
+    "attribute": 0
+  },
+  {
+    "id": 49,
+    "slug": "dragon_knight",
+    "name": "Dragon Knight",
+    "attribute": 0
+  },
+  {
+    "id": 6,
+    "slug": "drow_ranger",
+    "name": "Drow Ranger",
+    "attribute": 1
+  },
+  {
+    "id": 107,
+    "slug": "earth_spirit",
+    "name": "Earth Spirit",
+    "attribute": 0
+  },
+  {
+    "id": 7,
+    "slug": "earthshaker",
+    "name": "Earthshaker",
+    "attribute": 0
+  },
+  {
+    "id": 103,
+    "slug": "elder_titan",
+    "name": "Elder Titan",
+    "attribute": 0
+  },
+  {
+    "id": 106,
+    "slug": "ember_spirit",
+    "name": "Ember Spirit",
+    "attribute": 1
+  },
+  {
+    "id": 58,
+    "slug": "enchantress",
+    "name": "Enchantress",
+    "attribute": 2
+  },
+  {
+    "id": 33,
+    "slug": "enigma",
+    "name": "Enigma",
+    "attribute": 3
+  },
+  {
+    "id": 41,
+    "slug": "faceless_void",
+    "name": "Faceless Void",
+    "attribute": 1
+  },
+  {
+    "id": 121,
+    "slug": "grimstroke",
+    "name": "Grimstroke",
+    "attribute": 2
+  },
+  {
+    "id": 72,
+    "slug": "gyrocopter",
+    "name": "Gyrocopter",
+    "attribute": 1
+  },
+  {
+    "id": 123,
+    "slug": "hoodwink",
+    "name": "Hoodwink",
+    "attribute": 1
+  },
+  {
+    "id": 59,
+    "slug": "huskar",
+    "name": "Huskar",
+    "attribute": 0
+  },
+  {
+    "id": 74,
+    "slug": "invoker",
+    "name": "Invoker",
+    "attribute": 2
+  },
+  {
+    "id": 91,
+    "slug": "wisp",
+    "name": "Io",
+    "attribute": 3
+  },
+  {
+    "id": 64,
+    "slug": "jakiro",
+    "name": "Jakiro",
+    "attribute": 2
+  },
+  {
+    "id": 8,
+    "slug": "juggernaut",
+    "name": "Juggernaut",
+    "attribute": 1
+  },
+  {
+    "id": 90,
+    "slug": "keeper_of_the_light",
+    "name": "Keeper of the Light",
+    "attribute": 2
+  },
+  {
+    "id": 145,
+    "slug": "kez",
+    "name": "Kez",
+    "attribute": 1
+  },
+  {
+    "id": 23,
+    "slug": "kunkka",
+    "name": "Kunkka",
+    "attribute": 0
+  },
+  {
+    "id": 155,
+    "slug": "largo",
+    "name": "Largo",
+    "attribute": 0
+  },
+  {
+    "id": 104,
+    "slug": "legion_commander",
+    "name": "Legion Commander",
+    "attribute": 0
+  },
+  {
+    "id": 52,
+    "slug": "leshrac",
+    "name": "Leshrac",
+    "attribute": 2
+  },
+  {
+    "id": 31,
+    "slug": "lich",
+    "name": "Lich",
+    "attribute": 2
+  },
+  {
+    "id": 54,
+    "slug": "life_stealer",
+    "name": "Lifestealer",
+    "attribute": 0
+  },
+  {
+    "id": 25,
+    "slug": "lina",
+    "name": "Lina",
+    "attribute": 2
+  },
+  {
+    "id": 26,
+    "slug": "lion",
+    "name": "Lion",
+    "attribute": 2
+  },
+  {
+    "id": 80,
+    "slug": "lone_druid",
+    "name": "Lone Druid",
+    "attribute": 1
+  },
+  {
+    "id": 48,
+    "slug": "luna",
+    "name": "Luna",
+    "attribute": 1
+  },
+  {
+    "id": 77,
+    "slug": "lycan",
+    "name": "Lycan",
+    "attribute": 0
+  },
+  {
+    "id": 97,
+    "slug": "magnataur",
+    "name": "Magnus",
+    "attribute": 3
+  },
+  {
+    "id": 136,
+    "slug": "marci",
+    "name": "Marci",
+    "attribute": 3
+  },
+  {
+    "id": 129,
+    "slug": "mars",
+    "name": "Mars",
+    "attribute": 0
+  },
+  {
+    "id": 94,
+    "slug": "medusa",
+    "name": "Medusa",
+    "attribute": 1
+  },
+  {
+    "id": 82,
+    "slug": "meepo",
+    "name": "Meepo",
+    "attribute": 3
+  },
+  {
+    "id": 9,
+    "slug": "mirana",
+    "name": "Mirana",
+    "attribute": 1
+  },
+  {
+    "id": 114,
+    "slug": "monkey_king",
+    "name": "Monkey King",
+    "attribute": 1
+  },
+  {
+    "id": 10,
+    "slug": "morphling",
+    "name": "Morphling",
+    "attribute": 1
+  },
+  {
+    "id": 138,
+    "slug": "muerta",
+    "name": "Muerta",
+    "attribute": 2
+  },
+  {
+    "id": 89,
+    "slug": "naga_siren",
+    "name": "Naga Siren",
+    "attribute": 1
+  },
+  {
+    "id": 53,
+    "slug": "furion",
+    "name": "Nature's Prophet",
+    "attribute": 3
+  },
+  {
+    "id": 36,
+    "slug": "necrolyte",
+    "name": "Necrophos",
+    "attribute": 2
+  },
+  {
+    "id": 60,
+    "slug": "night_stalker",
+    "name": "Night Stalker",
+    "attribute": 0
+  },
+  {
+    "id": 88,
+    "slug": "nyx_assassin",
+    "name": "Nyx Assassin",
+    "attribute": 3
+  },
+  {
+    "id": 84,
+    "slug": "ogre_magi",
+    "name": "Ogre Magi",
+    "attribute": 0
+  },
+  {
+    "id": 57,
+    "slug": "omniknight",
+    "name": "Omniknight",
+    "attribute": 0
+  },
+  {
+    "id": 111,
+    "slug": "oracle",
+    "name": "Oracle",
+    "attribute": 2
+  },
+  {
+    "id": 76,
+    "slug": "obsidian_destroyer",
+    "name": "Outworld Destroyer",
+    "attribute": 2
+  },
+  {
+    "id": 120,
+    "slug": "pangolier",
+    "name": "Pangolier",
+    "attribute": 3
+  },
+  {
+    "id": 44,
+    "slug": "phantom_assassin",
+    "name": "Phantom Assassin",
+    "attribute": 1
+  },
+  {
+    "id": 12,
+    "slug": "phantom_lancer",
+    "name": "Phantom Lancer",
+    "attribute": 1
+  },
+  {
+    "id": 110,
+    "slug": "phoenix",
+    "name": "Phoenix",
+    "attribute": 0
+  },
+  {
+    "id": 137,
+    "slug": "primal_beast",
+    "name": "Primal Beast",
+    "attribute": 0
+  },
+  {
+    "id": 13,
+    "slug": "puck",
+    "name": "Puck",
+    "attribute": 2
+  },
+  {
+    "id": 14,
+    "slug": "pudge",
+    "name": "Pudge",
+    "attribute": 0
+  },
+  {
+    "id": 45,
+    "slug": "pugna",
+    "name": "Pugna",
+    "attribute": 2
+  },
+  {
+    "id": 39,
+    "slug": "queenofpain",
+    "name": "Queen of Pain",
+    "attribute": 2
+  },
+  {
+    "id": 15,
+    "slug": "razor",
+    "name": "Razor",
+    "attribute": 1
+  },
+  {
+    "id": 32,
+    "slug": "riki",
+    "name": "Riki",
+    "attribute": 1
+  },
+  {
+    "id": 131,
+    "slug": "ringmaster",
+    "name": "Ringmaster",
+    "attribute": 2
+  },
+  {
+    "id": 86,
+    "slug": "rubick",
+    "name": "Rubick",
+    "attribute": 2
+  },
+  {
+    "id": 16,
+    "slug": "sand_king",
+    "name": "Sand King",
+    "attribute": 3
+  },
+  {
+    "id": 79,
+    "slug": "shadow_demon",
+    "name": "Shadow Demon",
+    "attribute": 2
+  },
+  {
+    "id": 11,
+    "slug": "nevermore",
+    "name": "Shadow Fiend",
+    "attribute": 1
+  },
+  {
+    "id": 27,
+    "slug": "shadow_shaman",
+    "name": "Shadow Shaman",
+    "attribute": 2
+  },
+  {
+    "id": 75,
+    "slug": "silencer",
+    "name": "Silencer",
+    "attribute": 2
+  },
+  {
+    "id": 101,
+    "slug": "skywrath_mage",
+    "name": "Skywrath Mage",
+    "attribute": 2
+  },
+  {
+    "id": 28,
+    "slug": "slardar",
+    "name": "Slardar",
+    "attribute": 0
+  },
+  {
+    "id": 93,
+    "slug": "slark",
+    "name": "Slark",
+    "attribute": 1
+  },
+  {
+    "id": 128,
+    "slug": "snapfire",
+    "name": "Snapfire",
+    "attribute": 3
+  },
+  {
+    "id": 35,
+    "slug": "sniper",
+    "name": "Sniper",
+    "attribute": 1
+  },
+  {
+    "id": 67,
+    "slug": "spectre",
+    "name": "Spectre",
+    "attribute": 1
+  },
+  {
+    "id": 71,
+    "slug": "spirit_breaker",
+    "name": "Spirit Breaker",
+    "attribute": 0
+  },
+  {
+    "id": 17,
+    "slug": "storm_spirit",
+    "name": "Storm Spirit",
+    "attribute": 2
+  },
+  {
+    "id": 18,
+    "slug": "sven",
+    "name": "Sven",
+    "attribute": 0
+  },
+  {
+    "id": 105,
+    "slug": "techies",
+    "name": "Techies",
+    "attribute": 3
+  },
+  {
+    "id": 46,
+    "slug": "templar_assassin",
+    "name": "Templar Assassin",
+    "attribute": 1
+  },
+  {
+    "id": 109,
+    "slug": "terrorblade",
+    "name": "Terrorblade",
+    "attribute": 1
+  },
+  {
+    "id": 29,
+    "slug": "tidehunter",
+    "name": "Tidehunter",
+    "attribute": 0
+  },
+  {
+    "id": 98,
+    "slug": "shredder",
+    "name": "Timbersaw",
+    "attribute": 0
+  },
+  {
+    "id": 34,
+    "slug": "tinker",
+    "name": "Tinker",
+    "attribute": 2
+  },
+  {
+    "id": 19,
+    "slug": "tiny",
+    "name": "Tiny",
+    "attribute": 0
+  },
+  {
+    "id": 83,
+    "slug": "treant",
+    "name": "Treant Protector",
+    "attribute": 0
+  },
+  {
+    "id": 95,
+    "slug": "troll_warlord",
+    "name": "Troll Warlord",
+    "attribute": 1
+  },
+  {
+    "id": 100,
+    "slug": "tusk",
+    "name": "Tusk",
+    "attribute": 0
+  },
+  {
+    "id": 108,
+    "slug": "abyssal_underlord",
+    "name": "Underlord",
+    "attribute": 0
+  },
+  {
+    "id": 85,
+    "slug": "undying",
+    "name": "Undying",
+    "attribute": 0
+  },
+  {
+    "id": 70,
+    "slug": "ursa",
+    "name": "Ursa",
+    "attribute": 1
+  },
+  {
+    "id": 20,
+    "slug": "vengefulspirit",
+    "name": "Vengeful Spirit",
+    "attribute": 1
+  },
+  {
+    "id": 40,
+    "slug": "venomancer",
+    "name": "Venomancer",
+    "attribute": 3
+  },
+  {
+    "id": 47,
+    "slug": "viper",
+    "name": "Viper",
+    "attribute": 1
+  },
+  {
+    "id": 92,
+    "slug": "visage",
+    "name": "Visage",
+    "attribute": 3
+  },
+  {
+    "id": 126,
+    "slug": "void_spirit",
+    "name": "Void Spirit",
+    "attribute": 3
+  },
+  {
+    "id": 37,
+    "slug": "warlock",
+    "name": "Warlock",
+    "attribute": 2
+  },
+  {
+    "id": 63,
+    "slug": "weaver",
+    "name": "Weaver",
+    "attribute": 1
+  },
+  {
+    "id": 21,
+    "slug": "windrunner",
+    "name": "Windranger",
+    "attribute": 3
+  },
+  {
+    "id": 112,
+    "slug": "winter_wyvern",
+    "name": "Winter Wyvern",
+    "attribute": 2
+  },
+  {
+    "id": 30,
+    "slug": "witch_doctor",
+    "name": "Witch Doctor",
+    "attribute": 2
+  },
+  {
+    "id": 42,
+    "slug": "skeleton_king",
+    "name": "Wraith King",
+    "attribute": 0
+  },
+  {
+    "id": 22,
+    "slug": "zuus",
+    "name": "Zeus",
+    "attribute": 2
+  }
+]
