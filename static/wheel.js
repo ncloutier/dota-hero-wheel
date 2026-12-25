@@ -1,4 +1,5 @@
 import { RANDOM_POOL_SIZES, prepareRoster, validatePools, randomIndex, makePool } from "./pools.mjs";
+import { boundariesPassed, unlockAudio, playClick } from "./click.mjs";
 
 (() => {
   "use strict";
@@ -267,6 +268,7 @@ import { RANDOM_POOL_SIZES, prepareRoster, validatePools, randomIndex, makePool 
     const state = current;
     if (!state || state.spinning) return;
     state.spinning = true;
+    unlockAudio();
     state.game.querySelector("#error").hidden = true;
     busy(state, true);
     try {
@@ -287,6 +289,7 @@ import { RANDOM_POOL_SIZES, prepareRoster, validatePools, randomIndex, makePool 
     const travel = (reducedMotion.matches ? 0 : 5) * TAU + normalize(target - normalize(initial));
     const duration = reducedMotion.matches ? 0 : 4400;
     const started = performance.now();
+    let passed = boundariesPassed(initial, step);
     state.winner = null;
 
     function frame(now) {
@@ -303,6 +306,9 @@ import { RANDOM_POOL_SIZES, prepareRoster, validatePools, randomIndex, makePool 
         busy(state, false);
         return;
       }
+      const nowPassed = boundariesPassed(state.angle, step);
+      if (nowPassed !== passed) playClick();
+      passed = nowPassed;
       draw(state);
       requestAnimationFrame(frame);
     }
