@@ -1,49 +1,64 @@
-// Minimum time between clicks. Large pools pass the pointer hundreds of times
-// per second at full speed, which would otherwise blur into a harsh buzz.
-const MIN_GAP = 0.035;
+// Loops a recorded clip while the wheel spins.
+const CLIP_URL = new URL("./click.m4a", import.meta.url);
+const VOLUME = 0.5;
 
 let context = null;
-let buffer = null;
-let lastClick = -Infinity;
+let clipData = null;
+let clip = null;
+let playing = null;
 
-// How many slice boundaries have passed the pointer at this wheel angle.
-// Slices are centered on multiples of step, so boundaries sit half a step off.
-export function boundariesPassed(angle, step) {
-  return Math.floor(angle / step + 0.5);
+// Download the clip ahead of the first spin. Decoding waits until then,
+// because browsers only allow audio to start from a user gesture.
+export function preloadSpinSound() {
+  clipData = fetch(CLIP_URL).then(response => {
+    if (!response.ok) throw new Error(`Spin sound request failed: ${response.status}`);
+    return response.arrayBuffer();
+  });
+  clipData.catch(() => {}); // Reported by startSpinSound.
 }
 
-// Browsers only allow audio to start from a user gesture, so call this from
-// the spin button's click handler. Sound is optional: failures are ignored.
-export function unlockAudio() {
+// Find where the sound starts and ends, in seconds, so that silence at either
+// end of the recording is left out of the loop.
+function audibleRange(buffer) {
+  const samples = buffer.getChannelData(0);
+  const audible = sample => Math.abs(sample) > 0.01;
+  const first = samples.findIndex(audible);
+  if (first === -1) return { start: 0, end: buffer.duration };
+  const last = samples.findLastIndex(audible);
+  return { start: first / buffer.sampleRate, end: (last + 1) / buffer.sampleRate };
+}
+
+// Call from the spin button's click handler. Sound is optional: a failure
+// here never interrupts the spin.
+export async function startSpinSound() {
+  stopSpinSound();
+  const sound = playing = { source: null, gain: null };
   try {
-    if (!context) {
-      context = new AudioContext();
-      // A short burst of rapidly decaying noise sounds like a wheel's flapper.
-      const length = Math.ceil(context.sampleRate * 0.025);
-      buffer = context.createBuffer(1, length, context.sampleRate);
-      const samples = buffer.getChannelData(0);
-      for (let i = 0; i < length; i++) {
-        samples[i] = (Math.random() * 2 - 1) * Math.exp(-8 * i / length);
-      }
-    }
+    context ??= new AudioContext();
     if (context.state !== "running") context.resume().catch(() => {});
+    clip ??= clipData.then(data => context.decodeAudioData(data));
+    const buffer = await clip;
+    if (playing !== sound) return; // The wheel stopped while loading.
+    sound.gain = context.createGain();
+    sound.gain.gain.value = VOLUME;
+    sound.source = context.createBufferSource();
+    sound.source.buffer = buffer;
+    sound.source.loop = true;
+    const { start, end } = audibleRange(buffer);
+    sound.source.loopStart = start;
+    sound.source.loopEnd = end;
+    sound.source.connect(sound.gain).connect(context.destination);
+    sound.source.start(0, start);
   } catch (error) {
-    console.warn("Wheel sound unavailable.", error);
+    console.warn("Spin sound unavailable.", error);
   }
 }
 
-export function playClick() {
-  if (!buffer || context.state !== "running") return;
-  const now = context.currentTime;
-  if (now - lastClick < MIN_GAP) return;
-  lastClick = now;
-  const source = context.createBufferSource();
-  source.buffer = buffer;
-  const filter = context.createBiquadFilter();
-  filter.type = "bandpass";
-  filter.frequency.value = 2200;
-  const gain = context.createGain();
-  gain.gain.value = 0.5;
-  source.connect(filter).connect(gain).connect(context.destination);
-  source.start();
+export function stopSpinSound() {
+  if (playing?.source) {
+    // A very short fade avoids a pop when stopping mid-clip.
+    playing.gain.gain.setTargetAtTime(0, context.currentTime, 0.01);
+    playing.source.stop(context.currentTime + 0.06);
+  }
+  playing = null;
 }

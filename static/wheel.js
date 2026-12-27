@@ -1,5 +1,5 @@
 import { RANDOM_POOL_SIZES, prepareRoster, validatePools, randomIndex, makePool } from "./pools.mjs";
-import { boundariesPassed, unlockAudio, playClick } from "./click.mjs";
+import { preloadSpinSound, startSpinSound, stopSpinSound } from "./click.mjs";
 
 (() => {
   "use strict";
@@ -242,6 +242,7 @@ import { boundariesPassed, unlockAudio, playClick } from "./click.mjs";
     error.textContent = message;
     error.hidden = false;
     state.spinning = false;
+    stopSpinSound();
     busy(state, false);
   }
 
@@ -268,7 +269,6 @@ import { boundariesPassed, unlockAudio, playClick } from "./click.mjs";
     const state = current;
     if (!state || state.spinning) return;
     state.spinning = true;
-    unlockAudio();
     state.game.querySelector("#error").hidden = true;
     busy(state, true);
     try {
@@ -289,8 +289,8 @@ import { boundariesPassed, unlockAudio, playClick } from "./click.mjs";
     const travel = (reducedMotion.matches ? 0 : 5) * TAU + normalize(target - normalize(initial));
     const duration = reducedMotion.matches ? 0 : 4400;
     const started = performance.now();
-    let passed = boundariesPassed(initial, step);
     state.winner = null;
+    if (duration > 0) startSpinSound();
 
     function frame(now) {
       if (current !== state) return;
@@ -298,6 +298,7 @@ import { boundariesPassed, unlockAudio, playClick } from "./click.mjs";
       const ease = 1 - Math.pow(1 - progress, 4);
       state.angle = initial + travel * ease;
       if (progress === 1) {
+        stopSpinSound();
         state.angle = target;
         state.winner = index;
         state.spinning = false;
@@ -306,14 +307,12 @@ import { boundariesPassed, unlockAudio, playClick } from "./click.mjs";
         busy(state, false);
         return;
       }
-      const nowPassed = boundariesPassed(state.angle, step);
-      if (nowPassed !== passed) playClick();
-      passed = nowPassed;
       draw(state);
       requestAnimationFrame(frame);
     }
     requestAnimationFrame(frame);
   }
 
+  preloadSpinSound();
   initialize();
 })();
