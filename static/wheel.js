@@ -1,4 +1,5 @@
 import { RANDOM_POOL_SIZES, prepareRoster, validatePools, randomIndex, makePool } from "./pools.mjs";
+import { preloadSpinSound, startSpinSound, stopSpinSound } from "./click.mjs";
 
 (() => {
   "use strict";
@@ -241,6 +242,7 @@ import { RANDOM_POOL_SIZES, prepareRoster, validatePools, randomIndex, makePool 
     error.textContent = message;
     error.hidden = false;
     state.spinning = false;
+    stopSpinSound();
     busy(state, false);
   }
 
@@ -288,6 +290,7 @@ import { RANDOM_POOL_SIZES, prepareRoster, validatePools, randomIndex, makePool 
     const duration = reducedMotion.matches ? 0 : 4400;
     const started = performance.now();
     state.winner = null;
+    if (duration > 0) startSpinSound();
 
     function frame(now) {
       if (current !== state) return;
@@ -295,6 +298,7 @@ import { RANDOM_POOL_SIZES, prepareRoster, validatePools, randomIndex, makePool 
       const ease = 1 - Math.pow(1 - progress, 4);
       state.angle = initial + travel * ease;
       if (progress === 1) {
+        stopSpinSound();
         state.angle = target;
         state.winner = index;
         state.spinning = false;
@@ -309,5 +313,6 @@ import { RANDOM_POOL_SIZES, prepareRoster, validatePools, randomIndex, makePool 
     requestAnimationFrame(frame);
   }
 
+  preloadSpinSound();
   initialize();
 })();
